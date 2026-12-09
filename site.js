@@ -86,6 +86,9 @@ for (const button of serviceGrid.querySelectorAll('[data-service]')) {
 const questions = [
   ['Consultá por disponibilidad', 'Elegí el servicio que te interesa y escribinos por WhatsApp para consultar por un turno.', 'Elegir un servicio', '#servicios'],
   ['Contanos qué tenés en mente', 'Podés indicar el servicio, el día y el horario que te quedan bien. Si tenés una foto de referencia, podés adjuntarla en el chat.', 'Abrir WhatsApp', 'https://wa.me/595985245644'],
+  ['Empezá por lo que estás buscando', 'Si tenés dudas entre dos servicios, contanos qué resultado querés. Para el color o el peinado, una foto de referencia puede ayudar. Si buscás un facial, contanos si te interesa una limpieza o una hidratación.', 'Ver los servicios', '#servicios'],
+  ['Prepará tu look para el evento', 'Podés preguntar por maquillaje social y peinado en el mismo mensaje. Pasanos la fecha, a qué hora necesitás estar lista y, si ya tenés una idea del look, mandanos una foto para consultar disponibilidad.', 'Consultar por mi evento', 'https://wa.me/595985245644?text=Hola%2C%20Carmelitas.%20Quisiera%20consultar%20por%20maquillaje%20y%20peinado%20para%20un%20evento.'],
+  ['Confirmá los detalles antes de agendar', 'Al escribir, indicá qué servicio te interesa y preguntá cuánto cuesta y cuánto tiempo conviene reservar. Para color o uñas, podés adjuntar una foto del tono o diseño que querés.', 'Consultar por WhatsApp', 'https://wa.me/595985245644?text=Hola%2C%20Carmelitas.%20Quisiera%20consultar%20el%20precio%20y%20la%20duraci%C3%B3n%20de%20un%20servicio.'],
   ['Te esperamos en Encarnación', 'El salón queda sobre 14 de Mayo. Abrí la ficha de Google Maps para ver la ubicación y armar tu recorrido.', 'Ver en Google Maps', document.querySelector('#maps').href],
 ];
 const faqButtons = document.querySelectorAll('[data-faq]');
