@@ -159,16 +159,21 @@ footer { background: var(--deep); color: var(--paper); }
 .footer-links a:hover, .footer-location a:hover strong { text-decoration: underline; text-underline-offset: 4px; }
 .footer-credit {
   display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px;
-  padding: 12px max(var(--gutter),80px) 12px var(--gutter); border-top: 1px solid #ffffff29; font-size: .84rem;
+  padding: 12px max(var(--gutter),218px) 12px var(--gutter); border-top: 1px solid #ffffff29; font-size: .84rem;
 }
 .footer-credit a { display: inline-flex; align-items: center; min-height: 40px; margin-left: 7px; padding: 5px 10px; border: 1px solid #ffffff4d; color: var(--paper); font-weight: 700; }
 .footer-credit a:hover { background: #ffffff19; }
 .floating {
-  position: fixed; z-index: 3; right: 16px; bottom: max(16px,env(safe-area-inset-bottom));
-  width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%;
-  background: #146647; color: white; box-shadow: 0 3px 16px #0004;
+  position: fixed; z-index: 4;
+  inset-inline-end: max(16px,env(safe-area-inset-right));
+  inset-block-end: max(16px,env(safe-area-inset-bottom));
+  display: inline-flex; align-items: center; gap: 10px; min-height: 46px;
+  padding: 9px 15px; border: 1px solid #f7e7dc8c; border-radius: 999px;
+  background: #342a25d9; color: #fff9f4; backdrop-filter: blur(12px);
+  font-size: .87rem; font-weight: 700; line-height: 1.2;
 }
-.floating svg { width: 27px; height: 27px; }
+.floating:hover, .floating:focus-visible { background: #261f1b; border-color: #f7e7dc; }
+.floating svg { width: 17px; height: 17px; flex: none; }
 
 @media (max-width: 700px) {
   html { scroll-padding-top: 78px; }
@@ -198,6 +203,7 @@ footer { background: var(--deep); color: var(--paper); }
   .footer-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .footer-identity { grid-column: 1/-1; }
   .footer-actions { grid-template-columns: 1fr; }
+  .footer-credit { padding: 12px var(--gutter) calc(70px + env(safe-area-inset-bottom)); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

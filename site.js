@@ -101,8 +101,13 @@ for (const button of faqButtons) {
 }
 
 const bookingDialog = document.querySelector('#booking-dialog');
-document.querySelector('#open-booking').addEventListener('click', (event) => {
+function openBooking(event) {
   if (typeof bookingDialog.showModal !== 'function') return;
   event.preventDefault();
   bookingDialog.showModal();
-});
+}
+
+for (const link of [document.querySelector('#open-booking'), floatBook]) {
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', openBooking);
+}
