@@ -14,6 +14,7 @@ const serviceCredit = document.querySelector('#service-credit');
 const serviceDescription = document.querySelector('#service-description');
 const serviceBook = document.querySelector('#service-book');
 const floatBook = document.querySelector('#float-book');
+const bookingWhatsApp = document.querySelector('#booking-whatsapp');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let activeTrace;
 
@@ -69,6 +70,7 @@ function selectService(button) {
   serviceBook.href = url;
   serviceBook.textContent = `Consultar por ${name}`;
   floatBook.href = url;
+  bookingWhatsApp.href = url;
   drawTrace(button);
 }
 
@@ -93,3 +95,10 @@ for (const button of faqButtons) {
     faqLink.href = url;
   });
 }
+
+const bookingDialog = document.querySelector('#booking-dialog');
+document.querySelector('#open-booking').addEventListener('click', (event) => {
+  if (typeof bookingDialog.showModal !== 'function') return;
+  event.preventDefault();
+  bookingDialog.showModal();
+});
