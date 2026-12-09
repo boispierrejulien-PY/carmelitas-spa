@@ -115,3 +115,12 @@ for (const link of [document.querySelector('#open-booking'), floatBook]) {
   link.setAttribute('aria-haspopup', 'dialog');
   link.addEventListener('click', openBooking);
 }
+
+
+document.querySelector('#home-logo').addEventListener('click', (event) => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  history.replaceState(null, '', event.currentTarget.href);
+  window.scrollTo({top: 0, left: 0, behavior: 'instant'});
+  location.reload();
+});
