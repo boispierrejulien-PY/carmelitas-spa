@@ -15,6 +15,8 @@ const serviceDescription = document.querySelector('#service-description');
 const serviceBook = document.querySelector('#service-book');
 const floatBook = document.querySelector('#float-book');
 const bookingWhatsApp = document.querySelector('#booking-whatsapp');
+const footerWhatsApp = document.querySelector('#footer-whatsapp');
+const footerContactWhatsApp = document.querySelector('#footer-contact-whatsapp');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let activeTrace;
 
@@ -71,6 +73,8 @@ function selectService(button) {
   serviceBook.textContent = `Consultar por ${name}`;
   floatBook.href = url;
   bookingWhatsApp.href = url;
+  footerWhatsApp.href = url;
+  footerContactWhatsApp.href = url;
   drawTrace(button);
 }
 
