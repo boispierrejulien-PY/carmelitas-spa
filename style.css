@@ -97,7 +97,8 @@ button[aria-pressed=true]::after { content: "−" / ""; }
 button[aria-pressed=true], .choices button:hover, .faq-choices button:hover { background: var(--soft); }
 .service-panel { min-width: 0; background: var(--deep); color: var(--paper); }
 .service-panel figure { position: relative; background: var(--soft); }
-.service-panel img { height: clamp(240px,31vw,450px); object-position: center 35%; }
+.service-panel img { aspect-ratio: 4 / 3; height: auto; object-fit: contain; }
+.service-panel figcaption a:hover { text-decoration: underline; }
 .service-panel figcaption { position: absolute; right: 9px; bottom: 9px; background: var(--deep); color: white; padding: 4px 9px; font-size: .7rem; }
 .service-copy { display: grid; justify-items: start; gap: 15px; padding: clamp(16px,2.5vw,34px); }
 .service-copy .button { background: var(--paper); color: var(--ink); }
